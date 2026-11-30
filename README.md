@@ -5,7 +5,7 @@ Single-page Russian-language CV for a Junior Data Analyst, designed for GitHub P
 ## Contents
 
 - [`index.html`](index.html) — the complete responsive CV page with embedded styles.
-- [`output/pdf/CV_Abubakir_Yelnur.pdf`](output/pdf/CV_Abubakir_Yelnur.pdf) — color-preserving A4 PDF export.
+
 
 ## View locally
 
