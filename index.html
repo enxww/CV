@@ -53,14 +53,13 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
 }
 @page{size:A4;margin:12mm}
 @media print{
- :root,body{background:#fff!important;color:#111}
- :root{--bg:#fff;--bg2:#fff;--line:#ddd;--fg:#111;--mute:#444;--volt:#4b5b00}
- a{color:#111;border:0}
- .pcard{background:#fff;break-inside:avoid}
- .pcard:hover{background:#fff;color:inherit}
+ :root,body{background:var(--bg)!important;color:var(--fg)!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+ a{color:var(--volt);border:0}
+ .pcard{background:var(--bg2)!important;break-inside:avoid}
+ .pcard:hover{background:var(--bg2);color:inherit}
  .item,.pcard,section{break-inside:avoid}
- .kicker,h2{color:#4b5b00}
- .chips span{color:#111;border-color:#bbb}
+ .kicker,h2{color:var(--volt)}
+ .chips span{color:var(--fg);border-color:var(--line)}
  .wrap{padding:0;max-width:none}
 }
 </style>
@@ -107,9 +106,9 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
   <div class="body">
     <div class="projects">
       <div class="pcard">
-        <h4>Heston: калибровка по опционам SPY</h4>
-        <p>Python-пайплайн для калибровки модели Хестона по данным опционов SPY: NumPy, pandas, SciPy. Численная оптимизация, оценка точности через RMSE.</p>
-        <div class="meta">Quant · Optimization</div>
+        <h4>Abai-GPT: языковая модель с нуля</h4>
+        <p>Decoder-only Transformer на уровне символов (3.2M параметров, PyTorch) и GAN-критик на двунаправленном энкодере для стихов Абая. Валидационный loss 2.11 против 2.46 у биграммного бейзлайна. Критик даёт accuracy 92.5% и F1 90.3% и ранжирует сгенерированные строфы.</p>
+        <div class="meta">NLP · Transformer · GAN</div>
       </div>
       <div class="pcard">
         <h4>Bike-Sharing Demand</h4>
@@ -127,19 +126,9 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
         <div class="meta">Reinforcement Learning</div>
       </div>
       <div class="pcard">
-        <h4>PulseTrack AI</h4>
-        <p>Платформа аналитики фитнес-трекера в реальном времени: поток событий, обнаружение аномалий, ML и дашборд на Streamlit.</p>
-        <div class="meta">Real-Time Analytics · Streamlit</div>
-      </div>
-      <div class="pcard">
         <h4>FinTech Spec Auditor</h4>
         <p>Веб-приложение на FastAPI с четырьмя ИИ-агентами (платежи, KYC/AML, безопасность, логика). Проверяет техническое задание и выдаёт оценку готовности.</p>
         <div class="meta">LLM · Multi-agent</div>
-      </div>
-      <div class="pcard">
-        <h4>JOL Dispatch</h4>
-        <p>Стартап-MVP: планировщик служебных шаттлов для Астаны. Импорт списка, проверка адресов, группы на карте, экспорт XLSX и TXT. Интерфейс на трёх языках.</p>
-        <div class="meta">MVP · Product</div>
       </div>
       <div class="pcard">
         <h4>Федеративное обнаружение вторжений</h4>

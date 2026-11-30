@@ -5,6 +5,7 @@ Single-page Russian-language CV for a Junior Data Analyst, designed for GitHub P
 ## Contents
 
 - [`index.html`](index.html) — the complete responsive CV page with embedded styles.
+- [`output/pdf/CV_Abubakir_Elnur.pdf`](output/pdf/CV_Abubakir_Elnur.pdf) — color-preserving A4 PDF export.
 
 ## View locally
 
@@ -16,7 +17,7 @@ In the repository settings, open **Pages**, choose **Deploy from a branch**, and
 
 ## Print or export to PDF
 
-Open the page in a browser and use **Print → Save as PDF**. The page includes dedicated A4 print styles.
+Open the page in a browser and use **Print → Save as PDF**. Enable background graphics to preserve the dark theme and accent colors. The committed PDF is generated from the same HTML with its dedicated A4 print styles.
 
 ## External resources
 
