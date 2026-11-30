@@ -1,17 +1,27 @@
-# Portfolio and CV
+# CV — Abubakir Elnur
 
-This repository contains the source for a personal portfolio page.
+Single-page Russian-language CV for a Junior Data Analyst, designed for GitHub Pages and printing to PDF.
 
-## Publish it with GitHub Pages
+## Contents
 
-1. Open this repository on GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and the `/ (root)` folder.
-5. Save. GitHub will provide the public portfolio URL.
+- [`index.html`](index.html) — the complete responsive CV page with embedded styles.
 
-## Personalise before publishing
+## View locally
 
-- Upload your CV as `resume.pdf` or change the download link in `index.html`.
-- Replace the contact placeholder with your preferred professional contact details.
-- Update the introduction, skills, and featured projects as your work evolves.
+Open `index.html` in any modern browser. No build step or package installation is required.
+
+## Publish with GitHub Pages
+
+In the repository settings, open **Pages**, choose **Deploy from a branch**, and select the `main` branch with the `/ (root)` directory. GitHub will publish `index.html` as the site homepage.
+
+## Print or export to PDF
+
+Open the page in a browser and use **Print → Save as PDF**. The page includes dedicated A4 print styles.
+
+## External resources
+
+The page loads Archivo Black and Space Grotesk from Google Fonts. All layout and visual styles are stored directly in `index.html`.
+
+## License
+
+No reuse license has been selected for this personal CV.
